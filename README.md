@@ -1,0 +1,3 @@
+# Cine-Hunt
+The Movie Search Application is a responsive and interactive web app that enables users to search for movies, series, and episodes using real-time data from the OMDb API. Users can filter results by title, type, and release year, with smooth pagination for easy navigation through large result sets. The project stands out with live debounced search, animated UI feedback, loading indicators, smart error handling, and direct IMDb redirection for detailed viewing. Built using HTML, CSS, and JavaScript, it demonstrates strong API integration, asynchronous operations, performance optimization, and modern UI/UX design principles.
+
